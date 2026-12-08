@@ -247,3 +247,7 @@ python -m pytest -m interface    # abre o ícone da bandeja de verdade
 ```
 
 O que validar com voz real está em [CHECKLIST-VALIDACAO.md](CHECKLIST-VALIDACAO.md).
+
+## Licenca
+
+MIT — veja [LICENSE](LICENSE).
